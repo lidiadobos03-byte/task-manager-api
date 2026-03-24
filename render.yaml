@@ -1,0 +1,16 @@
+services:
+  - name: task-manager-api
+    type: web
+    runtime: docker
+    plan: free
+    region: frankfurt
+    repo: https://github.com/lidiadobos03-byte/task-manager-api
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: H2_CONSOLE_ENABLED
+        value: "false"
+

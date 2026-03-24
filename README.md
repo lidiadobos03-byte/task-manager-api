@@ -98,6 +98,12 @@ mvn spring-boot:run
 
 The API starts on `http://localhost:8080`.
 
+If you want the H2 console locally, start the app with:
+
+```bash
+H2_CONSOLE_ENABLED=true mvn spring-boot:run
+```
+
 ## Interactive Documentation
 
 - Swagger UI: `http://localhost:8080/swagger-ui.html`
@@ -130,6 +136,14 @@ Run the container:
 docker run -p 8080:8080 task-manager-api
 ```
 
+## Deploy On Render
+
+One-click deploy:
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/lidiadobos03-byte/task-manager-api)
+
+Render can deploy this repo directly from GitHub using the included `render.yaml` and `Dockerfile`.
+
 ## GitHub And CI
 
 - GitHub Actions workflow is included in `.github/workflows/ci.yml`
@@ -148,6 +162,7 @@ Suggested GitHub topics:
 
 - The app reads the runtime port from the `PORT` environment variable
 - A Dockerfile is included, so the project can be deployed on any Docker-friendly platform
+- A `render.yaml` blueprint is included for Render deployment
 - The database is in-memory H2, which is perfect for demos and interviews but not for production persistence
 
 ## Interview Prep
@@ -186,3 +201,4 @@ curl http://localhost:8080/tasks/summary
 
 - The database is in-memory, so data resets when the application stops.
 - Sample tasks are inserted automatically from `import.sql` on startup.
+- The H2 console is disabled by default for safer cloud deployment.
