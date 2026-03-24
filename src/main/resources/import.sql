@@ -1,0 +1,8 @@
+DELETE FROM tasks;
+
+INSERT INTO tasks (id, title, description, status, priority, due_date, completed_at, created_at, updated_at) VALUES (1, 'Prepare portfolio walkthrough', 'Create a short explanation for the backend architecture and trade-offs.', 'IN_PROGRESS', 'HIGH', DATE '2026-03-27', NULL, TIMESTAMP WITH TIME ZONE '2026-03-23 09:00:00+00:00', TIMESTAMP WITH TIME ZONE '2026-03-24 08:30:00+00:00');
+INSERT INTO tasks (id, title, description, status, priority, due_date, completed_at, created_at, updated_at) VALUES (2, 'Review validation edge cases', 'Double-check error messages and API responses before the interview.', 'TODO', 'MEDIUM', DATE '2026-03-29', NULL, TIMESTAMP WITH TIME ZONE '2026-03-24 10:15:00+00:00', TIMESTAMP WITH TIME ZONE '2026-03-24 10:15:00+00:00');
+INSERT INTO tasks (id, title, description, status, priority, due_date, completed_at, created_at, updated_at) VALUES (3, 'Follow up on overdue bugfix', 'Investigate why one deadline reminder was not sent in staging.', 'TODO', 'HIGH', DATE '2026-03-22', NULL, TIMESTAMP WITH TIME ZONE '2026-03-21 11:00:00+00:00', TIMESTAMP WITH TIME ZONE '2026-03-23 16:45:00+00:00');
+INSERT INTO tasks (id, title, description, status, priority, due_date, completed_at, created_at, updated_at) VALUES (4, 'Publish onboarding checklist', 'Final checklist was approved and shared with the team.', 'DONE', 'LOW', DATE '2026-03-20', TIMESTAMP WITH TIME ZONE '2026-03-20 15:30:00+00:00', TIMESTAMP WITH TIME ZONE '2026-03-18 08:00:00+00:00', TIMESTAMP WITH TIME ZONE '2026-03-20 15:30:00+00:00');
+
+ALTER TABLE tasks ALTER COLUMN id RESTART WITH 5;
